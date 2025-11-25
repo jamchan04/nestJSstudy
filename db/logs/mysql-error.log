@@ -1,0 +1,68 @@
+2025-09-11T19:12:28.948095+09:00 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-09-11T19:12:30.374701+09:00 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+2025-09-11T19:12:30.392183+09:00 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-11T19:12:30.393788+09:00 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.1.0) starting as process 1
+2025-09-11T19:12:30.511213+09:00 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-11T19:12:31.551319+09:00 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-11T19:12:32.775046+09:00 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-11T19:12:32.776110+09:00 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-11T19:12:32.792255+09:00 0 [Warning] [MY-011810] [Server] Insecure configuration for --pid-file: Location '/var/run/mysqld' in the path is accessible to all OS users. Consider choosing a different directory.
+2025-09-11T19:12:33.058410+09:00 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060, socket: /var/run/mysqld/mysqlx.sock
+2025-09-11T19:12:33.061150+09:00 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.1.0'  socket: '/var/run/mysqld/mysqld.sock'  port: 3306  MySQL Community Server - GPL.
+2025-09-11T20:40:45.080118+09:00 0 [System] [MY-013172] [Server] Received SHUTDOWN from user <via user signal>. Shutting down mysqld (Version: 8.1.0).
+2025-09-11T20:40:46.072208+09:00 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.1.0)  MySQL Community Server - GPL.
+2025-09-11T20:40:46.124485+09:00 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-09-16T11:03:10.914196+09:00 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-09-16T11:03:12.132763+09:00 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+2025-09-16T11:03:12.143931+09:00 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-16T11:03:12.144605+09:00 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.1.0) starting as process 1
+2025-09-16T11:03:12.897676+09:00 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-16T11:03:14.403342+09:00 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-16T11:03:15.085489+09:00 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-16T11:03:15.085759+09:00 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-16T11:03:15.091132+09:00 0 [Warning] [MY-011810] [Server] Insecure configuration for --pid-file: Location '/var/run/mysqld' in the path is accessible to all OS users. Consider choosing a different directory.
+2025-09-16T11:03:15.589613+09:00 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060, socket: /var/run/mysqld/mysqlx.sock
+2025-09-16T11:03:15.590687+09:00 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.1.0'  socket: '/var/run/mysqld/mysqld.sock'  port: 3306  MySQL Community Server - GPL.
+2025-09-16T11:03:56.899435+09:00 0 [System] [MY-013172] [Server] Received SHUTDOWN from user <via user signal>. Shutting down mysqld (Version: 8.1.0).
+2025-09-16T11:03:58.433855+09:00 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.1.0)  MySQL Community Server - GPL.
+2025-09-16T11:03:58.436345+09:00 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-09-23T11:09:40.872732+09:00 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-09-23T11:09:42.066299+09:00 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+2025-09-23T11:09:42.079995+09:00 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-09-23T11:09:42.083635+09:00 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.1.0) starting as process 1
+2025-09-23T11:09:42.225215+09:00 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-09-23T11:09:44.521506+09:00 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-09-23T11:09:45.962171+09:00 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-09-23T11:09:45.962849+09:00 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-09-23T11:09:45.969491+09:00 0 [Warning] [MY-011810] [Server] Insecure configuration for --pid-file: Location '/var/run/mysqld' in the path is accessible to all OS users. Consider choosing a different directory.
+2025-09-23T11:09:46.120285+09:00 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.1.0'  socket: '/var/run/mysqld/mysqld.sock'  port: 3306  MySQL Community Server - GPL.
+2025-09-23T11:09:46.121150+09:00 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060, socket: /var/run/mysqld/mysqlx.sock
+2025-09-23T15:00:16.567218+09:00 8 [Warning] [MY-013360] [Server] Plugin mysql_native_password reported: ''mysql_native_password' is deprecated and will be removed in a future release. Please use caching_sha2_password instead'
+2025-09-23T15:38:33.385500+09:00 0 [System] [MY-013172] [Server] Received SHUTDOWN from user <via user signal>. Shutting down mysqld (Version: 8.1.0).
+2025-09-23T15:38:35.033429+09:00 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.1.0)  MySQL Community Server - GPL.
+2025-09-23T15:38:35.179505+09:00 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-11-18T12:20:06.654198+09:00 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-18T12:20:07.974312+09:00 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+2025-11-18T12:20:07.985235+09:00 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-11-18T12:20:07.987293+09:00 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.1.0) starting as process 1
+2025-11-18T12:20:08.042896+09:00 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-18T12:20:09.487740+09:00 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-18T12:20:10.242027+09:00 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-18T12:20:10.242473+09:00 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-18T12:20:10.254385+09:00 0 [Warning] [MY-011810] [Server] Insecure configuration for --pid-file: Location '/var/run/mysqld' in the path is accessible to all OS users. Consider choosing a different directory.
+2025-11-18T12:20:10.423497+09:00 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060, socket: /var/run/mysqld/mysqlx.sock
+2025-11-18T12:20:10.426345+09:00 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.1.0'  socket: '/var/run/mysqld/mysqld.sock'  port: 3306  MySQL Community Server - GPL.
+2025-11-18T20:27:42.925385+09:00 0 [System] [MY-013172] [Server] Received SHUTDOWN from user <via user signal>. Shutting down mysqld (Version: 8.1.0).
+2025-11-18T20:27:44.538316+09:00 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 8.1.0)  MySQL Community Server - GPL.
+2025-11-18T20:27:44.694904+09:00 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-11-25T12:16:32.239466+09:00 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-25T12:16:33.755076+09:00 0 [Warning] [MY-011068] [Server] The syntax '--skip-host-cache' is deprecated and will be removed in a future release. Please use SET GLOBAL host_cache_size=0 instead.
+2025-11-25T12:16:33.764041+09:00 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2025-11-25T12:16:33.765744+09:00 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 8.1.0) starting as process 1
+2025-11-25T12:16:33.871499+09:00 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-25T12:16:35.644174+09:00 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-25T12:16:36.823951+09:00 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-25T12:16:36.824920+09:00 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-25T12:16:36.853769+09:00 0 [Warning] [MY-011810] [Server] Insecure configuration for --pid-file: Location '/var/run/mysqld' in the path is accessible to all OS users. Consider choosing a different directory.
+2025-11-25T12:16:37.065493+09:00 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '8.1.0'  socket: '/var/run/mysqld/mysqld.sock'  port: 3306  MySQL Community Server - GPL.
+2025-11-25T12:16:37.065755+09:00 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060, socket: /var/run/mysqld/mysqlx.sock
